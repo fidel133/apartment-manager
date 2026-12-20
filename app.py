@@ -42,6 +42,8 @@ LOGIN_HTML = """
 <html>
 <head>
     <title>Apartment Management System - Owner Portal</title>
+    <meta name="google-site-verification" content="ToVepOg10BfMCO-LKR4HUpZOZoZ7pxVD-mmF8qKEU8c" />
+
     <meta name="google-site-verification" content="ToVep0g10BfMC0-LKR4HUpZ0Z0z7pxVD-mmF8qKEU8c" />
     <meta name="description" content="Online apartment management portal to track rent paid, due rent, water bills, and property maintenance.">
     <meta name="viewport" content="width=device-width, initial-scale=1">
